@@ -12,7 +12,7 @@ const jsonLd = {
   name: "HaidurQureshi Ltd",
   legalName: "HaidurQureshi Ltd",
   url: "https://haidurqureshi.com", // change if your main domain differs
-  email: "enquiries@haidurqureshi.com",
+  email: "info@haidurqureshi.com",
   description:
     "Custom websites, mobile apps and software systems for businesses.",
   identifier: "16936643", // Companies House number
