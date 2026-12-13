@@ -58,7 +58,7 @@ export default function Home() {
 
         <div className="mt-8 flex flex-col gap-3 sm:mt-10 sm:flex-row">
           <a
-            href="mailto:enquiries@haidurqureshi.com"
+            href="mailto:info@haidurqureshi.com"
             className="inline-flex h-12 items-center justify-center rounded-full bg-zinc-900 px-7 text-base font-medium text-white transition-colors hover:bg-zinc-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 sm:min-w-40 dark:bg-zinc-50 dark:text-zinc-900 dark:hover:bg-zinc-300"
           >
             Contact us
